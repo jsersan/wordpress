@@ -1,0 +1,9 @@
+/* Insignia Euskera en la leyenda (ikurriña) */
+.legend-badge.euskera {
+    width: 32px !important;
+    height: 32px !important;
+    border-radius: 50% !important;
+    border: 3px solid #fff !important;
+    box-shadow: 0 2px 6px rgba(0,0,0,.3) !important;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23d52b1e'/%3E%3Cpath d='M0 0L40 40M40 0L0 40' stroke='%23009b48' stroke-width='5'/%3E%3Cpath d='M20 0V40M0 20H40' stroke='%23fff' stroke-width='5'/%3E%3C/svg%3E") center / cover no-repeat !important;
+}

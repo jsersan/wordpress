@@ -1,0 +1,1414 @@
+/* ========================================================================
+   ESTILOS COMPLETOS PARA TXEMASERRANO.COM
+   Incluye: Header corregido + Todos los estilos existentes
+   MODIFICADO: Colores actualizados para AJAX, MongoDB y Firebase
+   ======================================================================== */
+
+   * {
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #2563eb;
+    --secondary-color: #10b981;
+    --honor-color: #f59e0b;
+    --excellence-color: #8b5cf6;
+    --ai-color: #ec4899;
+}
+
+/* ========================================================================
+   FONDOS DE PÁGINA
+   ======================================================================== */
+
+/* Fondo morado SOLO para página de Acerca de */
+html.page-id-71,
+body.page-id-71 {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    background-attachment: fixed !important;
+    min-height: 100vh !important;
+    padding: 20px;
+}
+
+/* Fondo BLANCO para HOME y resto de páginas */
+html.home,
+body.home,
+html.page-id-2,
+body.page-id-2,
+html.page-id-70,
+body.page-id-70,
+html.page-id-165,
+body.page-id-165,
+html.page-id-72,
+body.page-id-72 {
+    background: #ffffff !important;
+    background-image: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Contenido con fondo semi-transparente */
+body.home .site-content,
+body.page-id-2 .site-content {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+}
+
+body.home .wp-block-kadence-rowlayout,
+body.page-id-2 .wp-block-kadence-rowlayout,
+body.page-id-70 .wp-block-kadence-rowlayout,
+body.page-id-165 .wp-block-kadence-rowlayout,
+body.page-id-72 .wp-block-kadence-rowlayout {
+    background: rgba(255, 255, 255, 0.98) !important;
+    border-radius: 20px !important;
+    padding: 40px 20px !important;
+    margin: 20px auto !important;
+    max-width: 1400px !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* ========================================================================
+   HEADER - ALTURA DOBLE Y ALINEADO A LA IZQUIERDA
+   ======================================================================== */
+
+/* ESTRUCTURA DEL HEADER - ALTURA DOBLE */
+.site-header,
+header.site-header {
+    background: url('http://txemaserrano.com/wordpress/wp-content/uploads/2026/02/—Pngtree—matrix-code-abstract-programming-background_1593627.png') center/cover no-repeat !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 1000 !important;
+    width: 100% !important;
+    padding: 0 !important;
+    min-height: 160px !important;
+    box-shadow: 0 4px 20px rgba(37, 99, 235, 0.3) !important;
+}
+
+/* Overlay azul sobre la imagen de fondo del header */
+.site-header::before,
+header.site-header::before {
+    content: '' !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.85) 0%, rgba(29, 78, 216, 0.85) 100%) !important;
+    z-index: 0 !important;
+    pointer-events: none !important;
+}
+
+/* Contenedor del header - ALINEADO A LA IZQUIERDA Y ALTURA DOBLE */
+.site-header .site-container,
+header.site-header .site-container,
+.site-header-wrap,
+.site-header .header-inner-wrap,
+.site-main-header-inner-wrap {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: flex-end !important;
+    width: 100% !important;
+    max-width: 1400px !important;
+    margin: 0 auto !important;
+    padding: 15px 20px 0 20px !important;
+    min-height: 160px !important;
+    position: relative !important;
+    z-index: 2 !important;
+}
+
+/* LOGO/BRANDING - ALINEADO CON EL CONTENIDO */
+.site-branding,
+.custom-logo-link,
+.site-title {
+    flex: 0 0 auto !important;
+    margin-right: auto !important;
+    padding-left: 0 !important;
+    align-self: flex-end !important;
+    padding-bottom: 8px !important;
+    position: relative !important;
+    z-index: 2 !important;
+}
+
+.site-branding,
+.site-title,
+.site-title a,
+.custom-logo-link,
+.site-branding a {
+    color: #ffffff !important;
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    text-decoration: none !important;
+    letter-spacing: 0.5px !important;
+}
+
+.site-title a:hover,
+.site-branding a:hover {
+    color: #f0f9ff !important;
+    text-decoration: none !important;
+}
+
+/* NAVEGACIÓN - PEGADA AL BORDE INFERIOR */
+.site-header-section-right,
+.site-header-main-section-right,
+.main-navigation,
+.site-navigation,
+.primary-navigation,
+#site-navigation,
+.header-navigation-layout-stretch,
+.header-navigation-layout-standard {
+    flex: 0 0 auto !important;
+    margin-left: auto !important;
+    display: flex !important;
+    align-items: flex-end !important;
+    align-self: flex-end !important;
+    position: relative !important;
+    z-index: 2 !important;
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.main-navigation ul,
+.site-navigation ul,
+.primary-navigation ul,
+#site-navigation ul,
+.header-menu-container > ul {
+    display: flex !important;
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    align-items: flex-end !important;
+    flex-wrap: nowrap !important;
+    margin-bottom: 0 !important;
+}
+
+.main-navigation ul li,
+.site-navigation ul li,
+.primary-navigation ul li,
+#site-navigation ul li,
+.header-menu-container > ul > li {
+    margin-left: 8px !important;
+    margin-right: 0 !important;
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.main-navigation ul li:first-child,
+.site-navigation ul li:first-child,
+.primary-navigation ul li:first-child,
+#site-navigation ul li:first-child,
+.header-menu-container > ul > li:first-child {
+    margin-left: 20px !important;
+}
+
+/* ENLACES DEL MENÚ - PEGADOS AL BORDE */
+.main-navigation a,
+.site-navigation a,
+.primary-navigation a,
+#site-navigation a,
+.main-navigation ul li a,
+.site-navigation ul li a,
+.primary-navigation ul li a,
+#site-navigation ul li a,
+.header-menu-container a {
+    color: #ffffff !important;
+    text-decoration: none !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    padding: 10px 18px 8px 18px !important;
+    border-radius: 8px 8px 0 0 !important;
+    transition: all 0.3s ease !important;
+    display: block !important;
+    position: relative !important;
+    margin-bottom: 0 !important;
+}
+
+.main-navigation a:hover,
+.site-navigation a:hover,
+.primary-navigation a:hover,
+#site-navigation a:hover,
+.header-menu-container a:hover {
+    background: rgba(255, 255, 255, 0.2) !important;
+    color: #ffffff !important;
+    transform: translateY(-2px) !important;
+}
+
+/* MENÚ ITEM ACTIVO */
+.main-navigation .current-menu-item > a,
+.site-navigation .current-menu-item > a,
+.main-navigation .current_page_item > a,
+.site-navigation .current_page_item > a,
+.primary-navigation .current-menu-item > a,
+#site-navigation .current-menu-item > a,
+.header-menu-container .current-menu-item > a,
+.main-navigation .current-menu-ancestor > a,
+.site-navigation .current-menu-ancestor > a {
+    background: rgba(255, 255, 255, 0.25) !important;
+    font-weight: 700 !important;
+    color: #ffffff !important;
+    border-bottom: 3px solid rgba(255, 255, 255, 0.9) !important;
+    padding-bottom: 8px !important;
+}
+
+/* FORZAR ESTILOS EN TODAS LAS PÁGINAS */
+.page-id-71 .site-header,
+.page-id-71 header.site-header,
+body.home .site-header,
+.page-id-2 .site-header,
+body.home header.site-header,
+.page-id-2 header.site-header,
+.page-id-70 .site-header,
+.page-id-165 .site-header,
+.page-id-70 header.site-header,
+.page-id-165 header.site-header,
+.page-id-72 .site-header,
+.page-id-72 header.site-header {
+    background: url('http://txemaserrano.com/wordpress/wp-content/uploads/2026/02/—Pngtree—matrix-code-abstract-programming-background_1593627.png') center/cover no-repeat !important;
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 1000 !important;
+    min-height: 160px !important;
+}
+
+/* ELIMINAR HERO SECTION */
+.entry-hero,
+section.entry-hero,
+.entry-hero-layout-standard,
+section.entry-hero.entry-hero-layout-standard {
+    display: none !important;
+}
+
+/* AJUSTAR CONTENIDO PARA QUE COINCIDA CON EL HEADER */
+.projects-container,
+.wp-block-kadence-rowlayout {
+    max-width: 1400px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .site-header,
+    header.site-header {
+        min-height: auto !important;
+    }
+
+    .site-header .site-container,
+    header.site-header .site-container {
+        flex-direction: column !important;
+        align-items: center !important;
+        padding: 15px 20px !important;
+        min-height: auto !important;
+    }
+    
+    .site-branding {
+        margin-bottom: 10px !important;
+        padding-bottom: 0 !important;
+        align-self: center !important;
+    }
+    
+    .site-header-section-right {
+        align-self: center !important;
+    }
+    
+    .main-navigation ul li:first-child,
+    .header-menu-container > ul > li:first-child {
+        margin-left: 0 !important;
+    }
+    
+    .main-navigation ul li,
+    .header-menu-container > ul > li {
+        margin-left: 5px !important;
+        margin-right: 5px !important;
+    }
+    
+    .main-navigation a,
+    .site-navigation a,
+    .header-menu-container a {
+        padding: 8px 12px !important;
+        font-size: 14px !important;
+    }
+}
+
+/* ========================================================================
+   FOOTER
+   ======================================================================== */
+
+body.home .site-footer,
+body.page-id-2 .site-footer,
+body.page-id-70 .site-footer,
+body.page-id-165 .site-footer,
+body.page-id-72 .site-footer {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%) !important;
+    color: #ffffff !important;
+    padding: 40px 20px !important;
+    margin-top: 40px !important;
+    display: block !important;
+    visibility: visible !important;
+    text-align: center !important;
+    font-size: 18px !important;
+}
+
+body.home .site-footer,
+body.home .site-footer *,
+body.home .site-footer p,
+body.home .site-footer a,
+body.page-id-2 .site-footer,
+body.page-id-2 .site-footer *,
+body.page-id-2 .site-footer p,
+body.page-id-2 .site-footer a,
+body.page-id-70 .site-footer,
+body.page-id-70 .site-footer *,
+body.page-id-70 .site-footer p,
+body.page-id-70 .site-footer a,
+body.page-id-165 .site-footer,
+body.page-id-165 .site-footer *,
+body.page-id-165 .site-footer p,
+body.page-id-165 .site-footer a,
+body.page-id-72 .site-footer,
+body.page-id-72 .site-footer *,
+body.page-id-72 .site-footer p,
+body.page-id-72 .site-footer a {
+    color: #ffffff !important;
+    font-size: 18px !important;
+}
+
+body.home .site-footer a:hover,
+body.page-id-2 .site-footer a:hover,
+body.page-id-70 .site-footer a:hover,
+body.page-id-165 .site-footer a:hover,
+body.page-id-72 .site-footer a:hover {
+    color: #60a5fa !important;
+}
+
+/* ========================================================================
+   SEPARADORES
+   ======================================================================== */
+
+body.home .kt-row-layout-bottom-sep,
+body.home .kt-row-layout-top-sep,
+body.page-id-2 .kt-row-layout-bottom-sep,
+body.page-id-2 .kt-row-layout-top-sep {
+    display: none !important;
+}
+
+/* ========================================================================
+   CONTENEDOR DE PROYECTOS
+   ======================================================================== */
+
+.projects-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px 20px 80px 20px;
+    background: transparent !important;
+}
+
+
+.tech-section {
+    margin-bottom: 80px;
+    background: transparent !important;
+}
+
+.tech-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 40px;
+    padding: 8px 20px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+.tech-icon {
+    width: 45px;
+    height: 45px;
+    padding: 8px;
+    border-radius: 15px;
+    background: #f8f9fa;
+    object-fit: contain;
+}
+
+.tech-title {
+    font-size: 36px;
+    font-weight: 800;
+    margin: 0;
+    color: #1a1a1a;
+}
+
+.tech-count {
+    font-size: 18px;
+    color: #666;
+    font-weight: 600;
+    margin-left: auto;
+    padding: 8px 20px;
+    background: #f0f0f0;
+    border-radius: 20px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.project-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, transparent, currentColor, transparent);
+    opacity: 0;
+    transition: opacity 0.4s;
+}
+
+.project-card:hover::before {
+    opacity: 1;
+}
+
+.project-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.card-header {
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: visible !important;
+    padding: 30px;
+    z-index: 1;
+}
+
+.card-header::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.15) 0%, transparent 70%);
+    animation: shimmer 4s infinite;
+}
+
+@keyframes shimmer {
+    0%, 100% { transform: translate(-20%, -20%) rotate(0deg); }
+    50% { transform: translate(20%, 20%) rotate(180deg); }
+}
+
+.tech-logo-large {
+    width: 80px;
+    height: 80px;
+    position: relative;
+    z-index: 1;
+    animation: float 3s ease-in-out infinite;
+    object-fit: contain;
+    max-width: 90px !important;
+    height: auto !important;
+    filter: drop-shadow(0 10px 15px rgba(0,0,0,0.1));
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+.tech-badge-new {
+    margin-top: 15px;
+    padding: 8px 20px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: white;
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255,255,255,0.3);
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.card-body {
+    padding: 30px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(to bottom, white, #fafafa);
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #1a1a1a;
+    line-height: 1.4;
+    min-height: 56px;
+    display: flex;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+    letter-spacing: -0.01em;
+    color: #1a202c !important;
+    line-height: 1.2 !important;
+}
+
+.card-decorative-line {
+    width: 50px;
+    height: 4px;
+    background: linear-gradient(90deg, currentColor, transparent);
+    margin-bottom: 15px;
+    border-radius: 2px;
+}
+
+.card-footer {
+    padding: 20px 30px;
+    background: white;
+    border-top: 2px solid #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.view-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 28px;
+    font-size: 14px;
+    font-weight: 700;
+    color: white;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 25px;
+    text-decoration: none;
+    transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+    position: relative;
+    overflow: hidden;
+}
+
+.view-button:hover {
+    transform: translateX(5px);
+    box-shadow: 0 6px 25px rgba(102, 126, 234, 0.6);
+}
+
+/* ========================================================================
+   INSIGNIAS DE PROYECTOS
+   ======================================================================== */
+
+.badges-legend {
+    max-width: 1400px !important;
+    margin: 0 auto 20px auto !important;
+    background: white !important;
+    border-radius: 20px !important;
+    padding: 20px 20px !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15) !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 50px !important;
+    flex-wrap: wrap !important;
+    margin-left: 20px !important;
+    margin-right: 20px !important;
+}
+
+.legend-title {
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    color: #1a1a1a !important;
+    margin: 0 !important;
+    flex-shrink: 0 !important;
+}
+
+.legend-items {
+    display: flex !important;
+    gap: 35px !important;
+    flex-wrap: wrap !important;
+    flex: 1 !important;
+}
+
+.legend-item {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+}
+
+.legend-badge {
+    width: 32px !important;
+    height: 32px !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 18px !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15) !important;
+    border: 2px solid white !important;
+    flex-shrink: 0 !important;
+}
+
+.legend-badge.honor {
+    background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%) !important;
+}
+
+.legend-badge.honor::before {
+    content: "🏆" !important;
+}
+
+.legend-badge.excellence {
+    background: linear-gradient(135deg, #8b5cf6 0%, #a78bfa 100%) !important;
+}
+
+.legend-badge.excellence::before {
+    content: "⭐" !important;
+}
+
+.legend-badge.ai {
+    background: linear-gradient(135deg, #ec4899 0%, #f472b6 100%) !important;
+}
+
+.legend-badge.ai::before {
+    content: "🤖" !important;
+}
+
+.legend-badge.database {
+    background: linear-gradient(135deg, #10b981 0%, #34d399 100%) !important;
+}
+
+.legend-badge.database::before {
+    content: "🗄️" !important;
+}
+
+.legend-badge.cloud {
+    background: linear-gradient(135deg, #60a5fa 0%, #93c5fd 100%) !important;
+}
+
+.legend-badge.cloud::before {
+    content: "☁️" !important;
+}
+
+.legend-text {
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    color: #4a5568 !important;
+}
+
+.badge-corner {
+    position: absolute !important;
+    top: 12px !important;
+    right: 12px !important;
+    width: 40px !important;
+    height: 40px !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 22px !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25) !important;
+    border: 3px solid white !important;
+    z-index: 10 !important;
+    transition: all 0.3s ease !important;
+}
+
+.badge-honor {
+    background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%) !important;
+}
+
+.badge-honor::before {
+    content: "🏆" !important;
+}
+
+.badge-excellence {
+    background: linear-gradient(135deg, #8b5cf6 0%, #a78bfa 100%) !important;
+}
+
+.badge-excellence::before {
+    content: "⭐" !important;
+}
+
+.badge-ai {
+    background: linear-gradient(135deg, #ec4899 0%, #f472b6 100%) !important;
+}
+
+.badge-ai::before {
+    content: "🤖" !important;
+}
+
+.badge-local-db,
+.badge-database {
+    background: linear-gradient(135deg, #10b981 0%, #34d399 100%) !important;
+}
+
+.badge-local-db::before,
+.badge-database::before {
+    content: "🗄️" !important;
+}
+
+.badge-cloud {
+    background: linear-gradient(135deg, #60a5fa 0%, #93c5fd 100%) !important;
+}
+
+.badge-cloud::before {
+    content: "☁️" !important;
+}
+
+.badge-euskera {
+    background: white !important;
+    overflow: hidden !important;
+}
+
+.badge-euskera::before {
+    content: "" !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/2/2d/Flag_of_the_Basque_Country.svg') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    z-index: 1 !important;
+    pointer-events: none !important;
+}
+
+.badge-english {
+    background: white !important;
+    overflow: hidden !important;
+}
+
+.badge-english::before {
+    content: "" !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/a/a5/Flag_of_the_United_Kingdom_%281-2%29.svg') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    z-index: 1 !important;
+    pointer-events: none !important;
+}
+
+.badge-language {
+    left: 12px !important;
+    right: auto !important;
+}
+
+.badge-language-2 {
+    left: 60px !important;
+    right: auto !important;
+}
+
+.badge-position-0,
+.position-0 {
+    right: 204px !important;
+}
+
+.badge-position-1,
+.position-1 {
+    right: 156px !important;
+}
+
+.badge-position-2,
+.position-2 {
+    right: 108px !important;
+}
+
+.badge-position-3,
+.position-3 {
+    right: 60px !important;
+}
+
+.badge-corner:not(.badge-position-1):not(.badge-position-2):not(.badge-position-3):not(.position-1):not(.position-2):not(.position-3) {
+    right: 12px !important;
+}
+
+.badge-ai:hover::after {
+    content: 'AI BUILT';
+    position: absolute;
+    bottom: -32px;
+    right: 0;
+    background: rgba(0,0,0,0.9);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    white-space: nowrap;
+    font-weight: 600;
+    z-index: 20;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.badge-honor:hover::after {
+    content: 'DESTACADO';
+    position: absolute;
+    bottom: -32px;
+    right: 0;
+    background: rgba(0,0,0,0.9);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    white-space: nowrap;
+    font-weight: 600;
+    z-index: 20;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.badge-excellence:hover::after {
+    content: 'EXCELENCIA';
+    position: absolute;
+    bottom: -32px;
+    right: 0;
+    background: rgba(0,0,0,0.9);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    white-space: nowrap;
+    font-weight: 600;
+    z-index: 20;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.badge-local-db:hover::after,
+.badge-database:hover::after {
+    content: 'LOCAL DB';
+    position: absolute;
+    bottom: -32px;
+    right: 0;
+    background: rgba(0,0,0,0.9);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    white-space: nowrap;
+    font-weight: 600;
+    z-index: 20;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.badge-cloud:hover::after {
+    content: 'EN LA NUBE';
+    position: absolute;
+    bottom: -32px;
+    right: 0;
+    background: rgba(0,0,0,0.9);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    white-space: nowrap;
+    font-weight: 600;
+    z-index: 20;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.badge-euskera:hover::after {
+    content: 'Versión en Euskera';
+    position: absolute;
+    bottom: -32px;
+    left: 0;
+    background: rgba(0,0,0,0.9);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 11px;
+    white-space: nowrap;
+    font-weight: 600;
+    z-index: 200;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    pointer-events: none;
+}
+
+.badge-english:hover::after {
+    content: 'Versión en Inglés';
+    position: absolute;
+    bottom: -32px;
+    left: 0;
+    background: rgba(0,0,0,0.9);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 11px;
+    white-space: nowrap;
+    font-weight: 600;
+    z-index: 200;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    pointer-events: none;
+}
+
+@keyframes badge-glow {
+    0%, 100% { 
+        transform: scale(1); 
+        box-shadow: 0 4px 12px rgba(0,0,0,0.25); 
+    }
+    50% { 
+        transform: scale(1.1); 
+        box-shadow: 0 6px 20px rgba(0,0,0,0.35); 
+    }
+}
+
+.badge-corner:hover {
+    animation: badge-glow 1.5s ease-in-out infinite;
+}
+
+/* ========================================================================
+   COLORES POR TECNOLOGÍA - ACTUALIZADOS AJAX, MONGODB Y FIREBASE
+   ======================================================================== */
+
+.javascript .tech-header { border-left: 6px solid #f7df1e; }
+.javascript .card-header { background: linear-gradient(135deg, #f7df1e 0%, #e8c600 100%); }
+.javascript .card-decorative-line { background: linear-gradient(90deg, #f7df1e, transparent); }
+.javascript .view-button { 
+    background: linear-gradient(135deg, #f7df1e 0%, #e8c600 100%); 
+    color: #000; 
+    box-shadow: 0 4px 15px rgba(247, 223, 30, 0.4); 
+}
+
+/* AJAX - AZUL OSCURO MEJORADO PARA MEJOR CONTRASTE */
+.ajax .tech-header { border-left: 6px solid #005a87; }
+.ajax .card-header { background: linear-gradient(135deg, #005a87 0%, #003d5c 100%); }
+.ajax .card-decorative-line { background: linear-gradient(90deg, #005a87, transparent); }
+.ajax .view-button { 
+    background: linear-gradient(135deg, #005a87 0%, #003d5c 100%); 
+    box-shadow: 0 4px 15px rgba(0, 90, 135, 0.4); 
+}
+
+.googlemaps .tech-header { border-left: 6px solid #4285f4; }
+.googlemaps .card-header { background: linear-gradient(135deg, #4285f4 0%, #34a853 100%); }
+.googlemaps .card-decorative-line { background: linear-gradient(90deg, #4285f4, transparent); }
+.googlemaps .view-button { background: linear-gradient(135deg, #4285f4 0%, #34a853 100%); box-shadow: 0 4px 15px rgba(66, 133, 244, 0.4); }
+
+.openlayers .tech-header { border-left: 6px solid #1f6b75; }
+.openlayers .card-header { background: linear-gradient(135deg, #1f6b75 0%, #00a8cc 100%); }
+.openlayers .card-decorative-line { background: linear-gradient(90deg, #1f6b75, transparent); }
+.openlayers .view-button { background: linear-gradient(135deg, #1f6b75 0%, #00a8cc 100%); box-shadow: 0 4px 15px rgba(31, 107, 117, 0.4); }
+
+.angular .tech-header { border-left: 6px solid #dd0031; }
+.angular .card-header { background: linear-gradient(135deg, #dd0031 0%, #c3002f 100%); }
+.angular .card-decorative-line { background: linear-gradient(90deg, #dd0031, transparent); }
+.angular .view-button { background: linear-gradient(135deg, #dd0031 0%, #c3002f 100%); box-shadow: 0 4px 15px rgba(221, 0, 49, 0.4); }
+
+.react .tech-header { border-left: 6px solid #61dafb; }
+.react .card-header { background: linear-gradient(135deg, #61dafb 0%, #1d9ec2 100%); }
+.react .card-decorative-line { background: linear-gradient(90deg, #61dafb, transparent); }
+.react .view-button { background: linear-gradient(135deg, #61dafb 0%, #38bdf8 100%); color: #000; box-shadow: 0 4px 15px rgba(97, 218, 251, 0.4); }
+
+.vue .tech-header { border-left: 6px solid #42b883; }
+.vue .card-header { background: linear-gradient(135deg, #42b883 0%, #35495e 100%); }
+.vue .card-decorative-line { background: linear-gradient(90deg, #42b883, transparent); }
+.vue .view-button { background: linear-gradient(135deg, #42b883 0%, #35495e 100%); box-shadow: 0 4px 15px rgba(66, 184, 131, 0.4); }
+
+/* MONGODB - VERDE OSCURO MEJORADO PARA MEJOR CONTRASTE */
+.mongodb .tech-header { border-left: 6px solid #00684a; }
+.mongodb .card-header { background: linear-gradient(135deg, #00684a 0%, #004d38 100%); }
+.mongodb .card-decorative-line { background: linear-gradient(90deg, #00684a, transparent); }
+.mongodb .view-button { 
+    background: linear-gradient(135deg, #00684a 0%, #004d38 100%); 
+    box-shadow: 0 4px 15px rgba(0, 104, 74, 0.4); 
+}
+
+/* FIREBASE - NARANJA/ROJO OSCURO MEJORADO PARA MEJOR CONTRASTE */
+.firebase .tech-header { border-left: 6px solid #f57c00; }
+.firebase .card-header { background: linear-gradient(135deg, #ff6f00 0%, #e65100 100%); }
+.firebase .card-decorative-line { background: linear-gradient(90deg, #ff6f00, transparent); }
+.firebase .view-button { 
+    background: linear-gradient(135deg, #ff6f00 0%, #e65100 100%); 
+    box-shadow: 0 4px 15px rgba(255, 111, 0, 0.4); 
+}
+
+.exalumnos .tech-header { 
+    border-left: 6px solid #ff4757; 
+    background: white !important;
+}
+.exalumnos .tech-icon { 
+    fill: #ff4757; 
+}
+.exalumnos .card-header { 
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%); 
+}
+.exalumnos .card-decorative-line { 
+    background: linear-gradient(90deg, #ff6b6b, transparent); 
+}
+.exalumnos .view-button { 
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%); 
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4); 
+}
+
+/* ========================================================================
+   FORMULARIO DE CONTACTO
+   ======================================================================== */
+
+.wp-block-kadence-advancedheading[data-kb-block="kb-adv-heading72_d68e55-93"] {
+    display: none !important;
+}
+
+.kt-adv-heading72_f9cb38-49 {
+    max-width: 1400px !important;
+    width: 100% !important;
+    margin: 0 auto 20px auto !important;
+    line-height: 1.6 !important;
+    font-size: 16px !important;
+    color: #555 !important;
+    padding: 0 20px !important;
+}
+
+.wp-block-kadence-column.kadence-column72_1e8de1-a8 {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+}
+
+.wp-block-kadence-column.kadence-column72_1e8de1-a8 .kt-inside-inner-col {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+}
+
+#contactForm input:not(:placeholder-shown),
+#contactForm textarea:not(:placeholder-shown) {
+    background-color: rgba(191, 219, 254, 0.5) !important;
+    border-color: #93c5fd !important;
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+    outline: none !important;
+    border-color: #4a90e2 !important;
+    background-color: rgba(128, 128, 128, 0.15) !important;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1) !important;
+}
+
+#contactForm input::placeholder,
+#contactForm textarea::placeholder {
+    color: #999 !important;
+    opacity: 0.7 !important;
+}
+
+#submitBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.txema-form-msg.success {
+    color: #155724;
+    background-color: #d4edda;
+    border: 2px solid #28a745;
+}
+
+.txema-form-msg.error {
+    color: #721c24;
+    background-color: #f8d7da;
+    border: 2px solid #dc3545;
+}
+
+.page-id-72 .site-footer {
+    margin-top: 10px !important;
+}
+
+/* ========================================================================
+   RESPONSIVE
+   ======================================================================== */
+
+@media (max-width: 768px) {
+    .site-header,
+    header.site-header {
+        min-height: auto !important;
+    }
+
+    .site-header .site-container,
+    header.site-header .site-container {
+        flex-direction: column !important;
+        align-items: center !important;
+        padding: 15px 20px !important;
+        min-height: auto !important;
+    }
+    
+    .site-branding {
+        margin-bottom: 10px !important;
+        padding-bottom: 0 !important;
+        align-self: center !important;
+    }
+    
+    .site-header-section-right {
+        align-self: center !important;
+    }
+    
+    .main-navigation ul li:first-child,
+    .header-menu-container > ul > li:first-child {
+        margin-left: 0 !important;
+    }
+    
+    .main-navigation ul li,
+    .header-menu-container > ul > li {
+        margin-left: 5px !important;
+        margin-right: 5px !important;
+    }
+    
+    .main-navigation a,
+    .site-navigation a,
+    .header-menu-container a {
+        padding: 8px 12px !important;
+        font-size: 14px !important;
+    }
+
+    .badges-legend {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 20px !important;
+        padding: 20px 15px !important;
+    }
+
+    .legend-items {
+        gap: 20px !important;
+    }
+
+    #contactForm {
+        grid-template-columns: 1fr !important;
+        grid-template-rows: auto !important;
+        row-gap: 30px !important;
+        padding: 25px 20px 80px 20px !important;
+    }
+    
+    #contactForm .form-field {
+        grid-column: 1 !important;
+        grid-row: auto !important;
+    }
+    
+    #contactForm textarea {
+        min-height: 200px !important;
+    }
+}
+
+/* ========================================================================
+   CORRECCIÓN: MARCO VACÍO EN HOME Y ERROR 403
+   ======================================================================== */
+
+.kb-row-layout-id70_hero_simple,
+.kt-row-layout-id70_hero_simple {
+    display: none !important;
+}
+
+.page-id-2 .site-content,
+.page-id-2 #content,
+.home .site-content,
+.home #content {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+}
+
+.wp-block-kadence-rowlayout.kb-row-layout-id70_hero_simple {
+    display: none !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.entry-content > .alignfull:first-child:empty,
+.entry-content > .wp-block-kadence-rowlayout:first-child:empty {
+    display: none !important;
+}
+
+/* ========================================================================
+   MARGEN ENTRE HEADER Y CONTENIDO (5mm ≈ 20px)
+   ======================================================================== */
+
+.site-content,
+#content,
+.content-area {
+    padding-top: 20px !important;
+    margin-top: 0 !important;
+}
+
+.page-id-72 .site-content,
+.page-id-72 #content {
+    padding-top: 20px !important;
+}
+
+.page-id-2 .site-content,
+.home .site-content {
+    padding-top: 20px !important;
+}
+
+.page-id-70 .site-content,
+.page-id-165 .site-content {
+    padding-top: 20px !important;
+}
+
+.page-id-71 .site-content {
+    padding-top: 20px !important;
+}
+
+.entry-content-wrap,
+#inner-wrap {
+    padding-top: 20px !important;
+}
+
+body .site-content {
+    padding-top: 20px !important;
+}
+
+/* ========================================================================
+   MARCO PARA LA PÁGINA DE CONTACTAR
+   ======================================================================== */
+
+body.page-id-72 {
+    background: #ffffff !important;
+}
+
+body.page-id-72 .entry-content {
+    background: rgba(255, 255, 255, 0.98) !important;
+    border-radius: 20px !important;
+    padding: 40px 20px 80px 20px !important;
+    margin: 20px auto !important;
+    max-width: 1400px !important;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15) !important;
+}
+
+body.page-id-72 .entry-content > * {
+    max-width: 100% !important;
+}
+
+body.page-id-72 .contact-form-wrapper {
+    max-width: 100% !important;
+    padding: 0 !important;
+}
+
+/* ========================================================================
+   ESTILOS ESPECÍFICOS DE LA PÁGINA DE CONTACTAR
+   ======================================================================== */
+
+body.page-id-72 .entry-content p:first-of-type {
+    margin-top: 0 !important;
+    margin-bottom: 20px !important;
+}
+
+body.page-id-72 #submitBtn,
+body.page-id-72 form {
+    margin-bottom: 0 !important;
+}
+
+body.page-id-72 .wp-block-kadence-column {
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+body.page-id-72 .kt-adv-heading72_f9cb38-49 {
+    margin-bottom: 10px !important;
+}
+
+body.page-id-72 .kt-adv-heading72_f9cb38-49 + br {
+    display: none !important;
+}
+
+body.page-id-72 #contactForm,
+body.page-id-72 .txema-contact-form {
+    padding-bottom: 80px !important;
+}
+
+.contact-form-wrapper {
+    padding-bottom: 0 !important;
+    margin-bottom: 20px !important;
+}
+
+#contactForm,
+.txema-contact-form {
+    background: white !important;
+    border: 2px solid #e0e0e0 !important;
+    box-shadow: none !important;
+}
+
+body.page-id-72 .wp-block-kadence-column.kadence-column72_1e8de1-a8 {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+body.page-id-72 .site-footer {
+    margin-top: 30px !important;
+}
+
+/* ========================================================================
+   ALINEAR MOODLE A LA DERECHA DEL MENÚ
+   ======================================================================== */
+
+#menu-item-moodle,
+li#menu-item-moodle {
+    margin-left: auto !important;
+}
+
+.main-navigation ul li:last-child,
+.site-navigation ul li:last-child,
+.primary-navigation ul li:last-child,
+#site-navigation ul li:last-child,
+.header-menu-container > ul > li:last-child {
+    margin-left: auto !important;
+}
+
+.align-right,
+li.align-right {
+    margin-left: auto !important;
+}
+
+.header-navigation-layout-stretch ul li:last-child,
+.header-navigation-layout-standard ul li:last-child,
+.primary-menu-container > ul > li:last-child {
+    margin-left: auto !important;
+}
+
+.site-header nav ul,
+.main-navigation > ul,
+.primary-navigation > ul {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+}
+
+#menu-item-2209 {
+    margin-left: auto !important;
+    margin-right: 0 !important;
+}
+
+#primary-menu,
+ul#primary-menu,
+.primary-menu-container .menu,
+.header-menu-container .menu {
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+}
+
+#menu-item-2209.align-right {
+    margin-left: auto !important;
+    margin-right: 0 !important;
+}
+
+.primary-menu-container .menu li:not(#menu-item-2209) {
+    margin-right: 8px !important;
+}
+
+.primary-menu-container .menu li#menu-item-2209 {
+    margin-left: auto !important;
+    margin-right: 0 !important;
+}
+
+#menu-item-2209 {
+    order: 999 !important;
+}
